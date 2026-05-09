@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sản phẩm - HOMI</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <img src="../jpg/logo.jpg" alt="HOMI">
+            <div class="brand-info">
+                <h1>HOMI</h1>
+                <p>Mọi tiện ích, vạn yêu thương</p>
+            </div>
+        </div>
+
+<nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="shop.html">Sản phẩm</a>
+    <a href="about.html">Giới thiệu</a>
+    <a href="contact.html">Liên hệ</a>
+    <a href="login.html" id="login-link">Đăng nhập</a> 
+</nav>
+
+        <div class="header-icons">
+            <span onclick="toggleMenu()">☰</span>
+            <span onclick="toggleSearch()">🔍</span>
+
+            <a href="cart.html" class="cart-icon">
+      🛒
+      <span class="cart-count">0</span>
+    </a>
+        </div>
+
+    </header>
+
+    <div id="subMenu" style="display:none; position:absolute; top:70px; right:5%; background:white; padding:15px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.15); z-index:999;">
+        <a href="index.html">Trang chủ</a><br>
+        <a href="shop.html">Sản phẩm</a><br>
+        <a href="about.html">Giới thiệu</a><br>
+        <a href="login.html">Đăng nhập</a><br>
+        <a href="register.html">Đăng ký</a>
+    </div>
+
+    <div id="searchBox" style="display:none; position:absolute; top:70px; right:5%; background:white; padding:10px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.15); z-index:999;">
+        <input type="text" placeholder="Tìm sản phẩm..." style="padding:8px; border:1px solid #ccc; border-radius:6px;">
+    </div>
+
+    <section class="banner">
+        <img src="../jpg/banner.jpg" alt="Banner">
+    </section>
+    <section class="flash-sale">
+
+        <div class="flash-header">
+            <h2>⚡ FLASH SALE</h2>
+
+            <div class="flash-times">
+                <span class="time-slot" data-hour="8">08:00</span>
+                <span class="time-slot" data-hour="12">12:00</span>
+                <span class="time-slot" data-hour="20">20:00</span>
+            </div>
+
+            <div class="countdown">
+                <span id="status">Đang tải...</span> |
+                <span id="hours">00</span>:
+                <span id="minutes">00</span>:
+                <span id="seconds">00</span>
+            </div>
+        </div>
+
+        <div class="flash-products">
+
+            <div class="flash-item">
+                <img src="../jpg/noicomdien.jpg">
+                <p>Nồi Cơm Điện</p>
+                <span class="flash-price">690.000đ</span>
+            </div>
+
+            <div class="flash-item">
+                <img src="../jpg/noichienkhongdau.jpg">
+                <p>Nồi Chiên Không Dầu</p>
+                <span class="flash-price">1.990.000đ</span>
+            </div>
+
+            <div class="flash-item">
+                <img src="../jpg/robothutbui.jpg">
+                <p>Robot Hút Bụi</p>
+                <span class="flash-price">2.590.000đ</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="sale-marquee">
+        <div class="marquee-text">
+            🔥 SALE TOÀN BỘ SẢN PHẨM 🔥 GIẢM ĐẾN 25% 🔥 MUA NGAY 🔥
+        </div>
+    </div>
+
+    <main>
+        <h2 class="title">Tất cả sản phẩm</h2>
+
+        <h3 class="category-title">Thiết bị nhà bếp</h3>
+        <div class="product-list">
+
+            <div class="product">
+                <div class="sale-ribbon">-22%</div>
+
+                <div class="img-wrapper">
+                    <img src="../jpg/noicomdien.jpg">
+                </div>
+
+                <h4>Nồi Cơm Điện</h4>
+                <p class="product-description"></p>
+                <p class="price">
+                    <span class="new-price">690.000đ</span>
+                    <span class="old-price">890.000đ</span>
+                </p>
+
+                <a href="product.html?name=Nồi Cơm Điện&price=690000&img=noicomdien.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+            <div class="product">
+                <div class="sale-ribbon">-18%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/beptudoi.jpg">
+                </div>
+                <h4>Bếp Từ Đôi</h4>
+                <p class="price">
+                    <span class="new-price">1.790.000đ</span>
+                    <span class="old-price">2.190.000đ</span>
+                </p>
+                <a href="product.html?name=Bếp Từ Đôi&price=1790000&img=beptudoi.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+            <div class="product">
+                <div class="sale-ribbon">-20%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/noichienkhongdau.jpg">
+                </div>
+                <h4>Nồi Chiên Không Dầu</h4>
+                <p class="price">
+                    <span class="new-price">1.990.000đ</span>
+                    <span class="old-price">2.490.000đ</span>
+                </p>
+                <a href="product.html?name=Nồi Chiên Không Dầu&price=1990000&img=noichienkhongdau.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+        </div>
+
+        <h3 class="category-title">Dụng cụ chế biến thực phẩm</h3>
+        <div class="product-list">
+
+            <div class="product">
+                <div class="sale-ribbon">-15%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/mayxaysinhto.jpg">
+                </div>
+                <h4>Máy Xay Sinh Tố</h4>
+                <p class="price">
+                    <span class="new-price">1.090.000đ</span>
+                    <span class="old-price">1.290.000đ</span>
+                </p>
+                <a href="product.html?name=Máy Xay Sinh Tố&price=1090000&img=mayxaysinhto.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+            <div class="product">
+                <div class="sale-ribbon">-19%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/maykhuaybot.jpg">
+                </div>
+                <h4>Máy Khuấy Bột</h4>
+                <p class="price">
+                    <span class="new-price">1.500.000đ</span>
+                    <span class="old-price">1.850.000đ</span>
+                </p>
+                <a href="product.html?name=Máy Khuấy Bột&price=1500000&img=maykhuaybot.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+            <div class="product">
+                <div class="sale-ribbon">-10%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/kegiavi.jpg">
+                </div>
+                <h4>Kệ Đựng Gia Vị</h4>
+                <p class="price">
+                    <span class="new-price">290.000đ</span>
+                    <span class="old-price">320.000đ</span>
+                </p>
+                <a href="product.html?name=Kệ Đựng Gia Vị&price=290000&img=kegiavi.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+        </div>
+
+        <h3 class="category-title">Thiết bị vệ sinh & làm sạch</h3>
+        <div class="product-list">
+
+            <div class="product">
+                <div class="sale-ribbon">-25%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/robothutbui.jpg">
+                </div>
+                <h4>Robot Hút Bụi</h4>
+                <p class="price">
+                    <span class="new-price">2.590.000đ</span>
+                    <span class="old-price">3.490.000đ</span>
+                </p>
+                <a href="product.html?name=Robot Hút Bụi&price=2590000&img=robothutbui.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+            <div class="product">
+                <div class="sale-ribbon">-20%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/mayhutbuicamtay.jpg">
+                </div>
+                <h4>Máy Hút Bụi Cầm Tay</h4>
+                <p class="price">
+                    <span class="new-price">2.590.000đ</span>
+                    <span class="old-price">3.200.000đ</span>
+                </p>
+                <a href="product.html?name=Máy Hút Bụi Cầm Tay&price=2590000&img=mayhutbuicamtay.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+            <div class="product">
+                <div class="sale-ribbon">-15%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/bolaunhathongminh.jpg">
+                </div>
+                <h4>Bộ Lau Nhà Thông Minh</h4>
+                <p class="price">
+                    <span class="new-price">380.000đ</span>
+                    <span class="old-price">450.000đ</span>
+                </p>
+                <a href="product.html?name=Bộ Lau Nhà Thông Minh&price=380000&img=bolaunhathongminh.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+        </div>
+
+        <h3 class="category-title">Điện gia dụng & tiện ích</h3>
+        <div class="product-list">
+
+            <div class="product">
+                <div class="sale-ribbon">-18%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/quatdieuhoa.jpg">
+                </div>
+                <h4>Quạt Điều Hòa</h4>
+                <p class="price">
+                    <span class="new-price">1.390.000đ</span>
+                    <span class="old-price">1.690.000đ</span>
+                </p>
+                <a href="product.html?name=Quạt Điều Hòa&price=1390000&img=quatdieuhoa.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+            <div class="product">
+                <div class="sale-ribbon">-15%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/maylockhongkhi.jpg">
+                </div>
+                <h4>Máy Lọc Không Khí</h4>
+                <p class="price">
+                    <span class="new-price">3.300.000đ</span>
+                    <span class="old-price">3.900.000đ</span>
+                </p>
+                <a href="product.html?name=Máy Lọc Không Khí&price=3300000&img=maylockhongkhi.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+            <div class="product">
+                <div class="sale-ribbon">-10%</div>
+                <div class="img-wrapper">
+                    <img src="../jpg/hopdungthucpham.jpg">
+                </div>
+                <h4>Hộp Đựng Thực Phẩm</h4>
+                <p class="price">
+                    <span class="new-price">110.000đ</span>
+                    <span class="old-price">120.000đ</span>
+                </p>
+                <a href="product.html?name=Hộp Đựng Thực Phẩm&price=110000&img=hopdungthucpham.jpg">
+                    <button>Xem chi tiết</button>
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-col brand">
+                <img src="../jpg/logo.jpg" class="footer-logo">
+                <p class="brand-desc">
+                    HOMI mang đến giải pháp gia dụng thông minh, giúp nâng tầm không gian sống và mang lại sự tiện nghi tối đa cho gia đình bạn.
+                </p>
+
+                <div class="socials">
+                    <a href="#">🌐</a>
+                    <a href="#">📘</a>
+                    <a href="#">📸</a>
+                    <a href="#">🎵</a>
+                </div>
+
+                <div class="footer-map">
+                    <h4>Bản đồ cửa hàng</h4>
+
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps?q=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM&output=embed" loading="lazy">
+          </iframe>
+                        <a href="https://www.google.com/maps?q=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM" target="_blank" class="map-overlay">
+            Xem trên Google Maps
+          </a>
+                    </div>
+
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM" target="_blank" class="btn-direction">
+          📍 Chỉ đường
+        </a>
+                </div>
+
+            </div>
+
+            <div class="footer-col">
+                <h4>Hỗ trợ khách hàng</h4>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="shop.html">Sản phẩm</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="#">Câu hỏi thường gặp</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Chính sách</h4>
+                <ul>
+                    <li><a href="#">Đổi trả</a></li>
+                    <li><a href="#">Bảo mật</a></li>
+                    <li><a href="#">Vận chuyển</a></li>
+                    <li><a href="#">Khuyến mãi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact">
+                <h4>Liên hệ</h4>
+                <p>📍 Dương Quảng Hàm, TP.HCM</p>
+                <p>📞 0969.003.410</p>
+                <p>📧 HOMI@gmail.com</p>
+
+                <form id="subscribeForm" class="subscribe-box">
+                    <input type="email" id="emailInput" placeholder="Nhập email..." required>
+                    <button type="submit" class="btn-sub">Gửi</button>
+                </form>
+                                      <div class="payment-methods">
+    <p>Phương thức thanh toán:</p>
+    <div class="payment-icons">
+        <img src="../jpg/Logo-MoMo-Square.webp" alt="Momo">
+        <img src="../jpg/vietcombank.jpg" alt="Vietcombank">
+        <img src="../jpg/debit card.jpg" alt="Vietcombank">
+    </div>
+</div>
+    </div>
+   </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 HOMI | Mọi tiện ích, vạn yêu thương
+        </div>
+    </footer>
+    <script src="../js/login.js"></script>
+    <script src="../js/product.js"></script>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("subMenu");
+            menu.style.display = menu.style.display === "block" ? "none" : "block";
+        }
+
+        function toggleSearch() {
+            const box = document.getElementById("searchBox");
+            box.style.display = box.style.display === "block" ? "none" : "block";
+        }
+
+        const toggle = document.querySelector(".menu-toggle");
+        const nav = document.querySelector("nav");
+
+        if (toggle) {
+            toggle.addEventListener("click", () => {
+                nav.classList.toggle("show");
+            });
+        }
+
+        const form = document.getElementById("subscribeForm");
+        const emailInput = document.getElementById("emailInput");
+
+        form.addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const email = emailInput.value.trim();
+
+            if (!email.includes("@") || !email.includes(".")) {
+                alert("Email không hợp lệ!");
+                return;
+            }
+
+            let list = JSON.parse(localStorage.getItem("subscribers")) || [];
+
+            if (list.includes(email)) {
+                alert("Email đã đăng ký rồi!");
+                return;
+            }
+
+            list.push(email);
+            localStorage.setItem("subscribers", JSON.stringify(list));
+
+            alert("Đăng ký thành công!");
+            emailInput.value = "";
+        });
+        const timeSlots = [8, 12, 20];
+
+        function updateFlashSale() {
+            const now = new Date();
+            const currentHour = now.getHours();
+
+            let activeSlot = null;
+
+            for (let i = 0; i < timeSlots.length; i++) {
+                if (currentHour >= timeSlots[i] && currentHour < timeSlots[i] + 2) {
+                    activeSlot = timeSlots[i];
+                }
+            }
+
+            let targetHour;
+
+            if (activeSlot !== null) {
+                document.getElementById("status").innerText = "Đang diễn ra";
+                targetHour = activeSlot + 2;
+            } else {
+                document.getElementById("status").innerText = "Sắp diễn ra";
+
+                for (let i = 0; i < timeSlots.length; i++) {
+                    if (currentHour < timeSlots[i]) {
+                        targetHour = timeSlots[i];
+                        break;
+                    }
+                }
+
+                if (!targetHour) {
+                    targetHour = timeSlots[0] + 24;
+                }
+            }
+
+            const endTime = new Date();
+            endTime.setHours(targetHour, 0, 0, 0);
+
+            const distance = endTime - now;
+
+            const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const s = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("hours").innerText = h.toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = m.toString().padStart(2, '0');
+            document.getElementById("seconds").innerText = s.toString().padStart(2, '0');
+
+            document.querySelectorAll(".time-slot").forEach(el => {
+                el.classList.remove("active");
+                if (parseInt(el.dataset.hour) === activeSlot) {
+                    el.classList.add("active");
+                }
+            });
+        }
+
+        setInterval(updateFlashSale, 1000);
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HOMI - Mọi tiện ích, vạn yêu thương</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="../jpg/logo.jpg" alt="HOMI">
+            <div class="brand-info">
+                <h1>HOMI</h1>
+                <p>Mọi tiện ích, vạn yêu thương</p>
+            </div>
+        </div>
+
+        <div id="user-logged-info" style="display: none; align-items: center; color: white; gap: 10px;">
+            <span style="font-size: 24px; background: #c47a4a; padding: 5px 10px; border-radius: 50%;">👤</span>
+            <div class="brand-info">
+                <h1 id="display-username" style="font-size: 16px; margin: 0; color: white;">Tên người dùng</h1>
+                <a href="javascript:void(0)" onclick="logout()" style="color: #ffcccc; font-size: 11px; text-decoration: underline;">Đăng xuất</a>
+            </div>
+        </div>
+
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="shop.html">Sản phẩm</a>
+            <a href="about.html">Giới thiệu</a>
+            <a href="contact.html">Liên hệ</a>
+            <a href="login.html" id="login-link">Đăng nhập</a>
+        </nav>
+
+        <div class="header-icons">
+            <span onclick="toggleMenu()">☰</span>
+            <span onclick="toggleSearch()">🔍</span>
+            <a href="cart.html" class="cart-icon">
+                🛒
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <div id="subMenu" style="display:none; position:absolute; top:70px; right:5%; background:white; padding:15px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.15); z-index:999;">
+        <a href="index.html">Trang chủ</a><br>
+        <a href="shop.html">Sản phẩm</a><br>
+        <a href="about.html">Giới thiệu</a><br>
+        <a href="login.html">Đăng nhập</a><br>
+        <a href="register.html">Đăng ký</a>
+    </div>
+
+    <div id="searchBox" style="display:none; position:absolute; top:70px; right:5%; background:white; padding:10px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.15); z-index:999;">
+        <input type="text" placeholder="Tìm sản phẩm..." style="padding:8px; border:1px solid #ccc; border-radius:6px;">
+    </div>
+
+    <section class="banner">
+        <img src="../jpg/banner.jpg" alt="Banner">
+    </section>
+
+    <div class="scrolling-text-container">
+        <div class="scrolling-text">
+            <span>✦ MIỄN PHÍ VẬN CHUYỂN ĐƠN HÀNG TRÊN 500K </span>
+            <span>✦ GIẢM 10% CHO KHÁCH HÀNG MỚI </span>
+            <span>✦ SẢN PHẨM NHÀ BẾP CAO CẤP HOMI </span>
+            <span>✦ BẢO HÀNH CHÍNH HÃNG 12 THÁNG </span>
+            <span>✦ MIỄN PHÍ VẬN CHUYỂN ĐƠN HÀNG TRÊN 500K </span>
+            <span>✦ GIẢM 10% CHO KHÁCH HÀNG MỚI </span>
+            <span>✦ SẢN PHẨM NHÀ BẾP CAO CẤP HOMI </span>
+            <span>✦ BẢO HÀNH CHÍNH HÃNG 12 THÁNG </span>
+        </div>
+    </div>
+
+    <section class="about-intro">
+        <div class="about-container">
+            <div class="about-image-grid">
+                <div class="big-image">
+                    <img src="../jpg/anh3.jpg" alt="">
+                </div>
+                <div class="small-images">
+                    <img src="../jpg/anh1.jpg" alt="">
+                    <img src="../jpg/anh2.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="cta-container">
+            <a href="shop.html" class="cta-button btn-secondary">MUA NGAY</a>
+            <a href="about.html" class="cta-button btn-secondary">TÌM HIỂU THÊM</a>
+            <a href="shop.html" class="cta-button btn-secondary">XEM CHI TIẾT</a>
+            <a href="contact.html" class="cta-button btn-secondary">LIÊN HỆ TƯ VẤN</a>
+        </div>
+    </section>
+
+    <main>
+        <h2 class="title">Sản phẩm nổi bật</h2>
+
+        <div class="product-list">
+
+            <div class="product">
+                <div class="img-wrapper">
+                    <img src="../jpg/maykhuaybot.jpg" alt="Máy khuấy bột">
+                </div>
+                <h4>Máy khuấy bột</h4>
+                <p class="price">1.500.000đ</p>
+                <div style="display:flex; gap:8px; justify-content:center; padding:0 15px 15px;">
+                    <button onclick="quickAddToCart('Máy Khuấy Bột', 1500000, 'maykhuaybot.jpg')">Mua ngay</button>
+                    <button onclick="window.location.href='product.html?name=Máy Khuấy Bột&price=1500000&img=maykhuaybot.jpg'">Xem chi tiết</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="img-wrapper">
+                    <img src="../jpg/noicomdien.jpg" alt="Nồi cơm điện">
+                </div>
+                <h4>Nồi cơm điện</h4>
+                <p class="price">690.000đ</p>
+                <div style="display:flex; gap:8px; justify-content:center; padding:0 15px 15px;">
+                    <button onclick="quickAddToCart('Nồi Cơm Điện', 690000, 'noicomdien.jpg')">Mua ngay</button>
+                    <button onclick="window.location.href='product.html?name=Nồi Cơm Điện&price=690000&img=noicomdien.jpg'">Xem chi tiết</button>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="img-wrapper">
+                    <img src="../jpg/noichienkhongdau.jpg" alt="Nồi chiên không dầu">
+                </div>
+                <h4>Nồi chiên không dầu</h4>
+                <p class="price">1.990.000đ</p>
+                <div style="display:flex; gap:8px; justify-content:center; padding:0 15px 15px;">
+                    <button onclick="quickAddToCart('Nồi Chiên Không Dầu', 1990000, 'noichienkhongdau.jpg')">Mua ngay</button>
+                    <button onclick="window.location.href='product.html?name=Nồi Chiên Không Dầu&price=1990000&img=noichienkhongdau.jpg'">Xem chi tiết</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="slider-container">
+        <div class="slider">
+            <img src="../jpg/fb1.jpg" alt="Feedback 1">
+            <img src="../jpg/fb2.jpg" alt="Feedback 2">
+            <img src="../jpg/fb3.jpg" alt="Feedback 3">
+            <img src="../jpg/fb1.jpg" alt="Feedback 1">
+            <img src="../jpg/fb2.jpg" alt="Feedback 2">
+            <img src="../jpg/fb3.jpg" alt="Feedback 3">
+        </div>
+
+        <section class="banner-footer">
+            <img src="../jpg/bannercuoi.jpg" alt="HOMI - Mọi tiện ích, vạn yêu thương" class="full-width-banner">
+        </section>
+
+        <footer>
+            <div class="footer-container">
+
+                <div class="footer-col brand">
+                    <img src="../jpg/logo.jpg" class="footer-logo">
+                    <p class="brand-desc">
+                        HOMI mang đến giải pháp gia dụng thông minh, giúp nâng tầm không gian sống và mang lại sự tiện nghi tối đa cho gia đình bạn.
+                    </p>
+                    <div class="socials">
+                        <a href="#">🌐</a>
+                        <a href="#">📘</a>
+                        <a href="#">📸</a>
+                        <a href="#">🎵</a>
+                    </div>
+                    <div class="footer-map">
+                        <h4>Bản đồ cửa hàng</h4>
+                        <div class="map-wrapper">
+                            <iframe src="https://www.google.com/maps?q=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM&output=embed" loading="lazy"></iframe>
+                            <a href="https://www.google.com/maps?q=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM" target="_blank" class="map-overlay">Xem trên Google Maps</a>
+                        </div>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM" target="_blank" class="btn-direction">📍 Chỉ đường</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Hỗ trợ khách hàng</h4>
+                    <ul>
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="shop.html">Sản phẩm</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                        <li><a href="#">Câu hỏi thường gặp</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Chính sách</h4>
+                    <ul>
+                        <li><a href="#">Đổi trả</a></li>
+                        <li><a href="#">Bảo mật</a></li>
+                        <li><a href="#">Vận chuyển</a></li>
+                        <li><a href="#">Khuyến mãi</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col contact">
+                    <h4>Liên hệ</h4>
+                    <p>📍 Dương Quảng Hàm, TP.HCM</p>
+                    <p>📞 0969.003.410</p>
+                    <p>📧 HOMI@gmail.com</p>
+                    <form id="subscribeForm" class="subscribe-box">
+                        <input type="email" id="emailInput" placeholder="Nhập email..." required>
+                        <button type="submit" class="btn-sub">Gửi</button>
+                    </form>
+                    <div class="payment-methods">
+                        <p>Phương thức thanh toán:</p>
+                        <div class="payment-icons">
+                            <img src="../jpg/Logo-MoMo-Square.webp" alt="Momo">
+                            <img src="../jpg/vietcombank.jpg" alt="Vietcombank">
+                            <img src="../jpg/debit card.jpg" alt="Debit Card">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 HOMI | Mọi tiện ích, vạn yêu thương
+            </div>
+        </footer>
+    </div>
+
+    <script src="../js/login.js"></script>
+    <script src="../js/product.js"></script>
+
+    <script>
+    function toggleMenu() {
+    const menu = document.getElementById("subMenu");
+    menu.style.display = menu.style.display === "block" ? "none" : "block";
+}
+
+function toggleSearch() {
+    const box = document.getElementById("searchBox");
+    box.style.display = box.style.display === "block" ? "none" : "block";
+}
+
+function quickAddToCart(name, price, img) {
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    const existing = cart.find(item => item.name === name);
+    if (existing) {
+        existing.qty += 1;
+    } else {
+        cart.push({ name, price, img, qty: 1 });
+    }
+    localStorage.setItem("cart", JSON.stringify(cart));
+    const total = cart.reduce((sum, item) => sum + item.qty, 0);
+    document.querySelectorAll(".cart-count").forEach(el => el.textContent = total);
+    window.location.href = "cart.html";
+}
+
+const form = document.getElementById("subscribeForm");
+const emailInput = document.getElementById("emailInput");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    const email = emailInput.value.trim();
+    if (!email.includes("@") || !email.includes(".")) {
+        alert("Email không hợp lệ!");
+        return;
+    }
+    let list = JSON.parse(localStorage.getItem("subscribers")) || [];
+    if (list.includes(email)) {
+        alert("Email đã đăng ký rồi!");
+        return;
+    }
+    list.push(email);
+    localStorage.setItem("subscribers", JSON.stringify(list));
+    alert("Đăng ký thành công!");
+    emailInput.value = "";
+});
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Giới thiệu - HOMI</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/about.css">
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <div id="guest-info" class="logo">
+      <img src="../jpg/logo.jpg" alt="HOMI">
+      <div class="brand-info">
+        <h1>HOMI</h1>
+        <p>Mọi tiện ích, vạn yêu thương</p>
+      </div>
+    </div>
+
+    <div id="user-logged-info" style="display: none; align-items: center; color: white; gap: 10px;">
+      <span style="font-size: 24px; background: #c47a4a; padding: 5px 10px; border-radius: 50%;">👤</span>
+      <div class="brand-info">
+        <h1 id="display-username" style="font-size: 16px; margin: 0; color: white;">Tên người dùng</h1>
+        <a href="javascript:void(0)" onclick="logout()" style="color: #ffcccc; font-size: 11px; text-decoration: underline;">Đăng xuất</a>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="shop.html">Sản phẩm</a>
+    <a href="about.html" class="active">Giới thiệu</a>
+    <a href="contact.html">Liên hệ</a>
+    <a id="nav-login-btn" href="login.html">Đăng nhập</a>
+  </nav>
+
+  <div class="header-icons">
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+    <span onclick="toggleSearch()">🔍</span>
+    <a href="cart.html" class="cart-icon">
+      🛒
+      <span class="cart-count">0</span>
+    </a>
+  </div>
+</header>
+
+<div id="subMenu" style="display:none; position:absolute; top:70px; right:5%; background:white; padding:15px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.15); z-index:999;">
+  <a href="index.html">Trang chủ</a><br>
+  <a href="shop.html">Sản phẩm</a><br>
+  <a href="about.html">Giới thiệu</a><br>
+  <a href="login.html">Đăng nhập</a><br>
+  <a href="register.html">Đăng ký</a>
+</div>
+
+<div id="searchBox" style="display:none; position:absolute; top:70px; right:5%; background:white; padding:10px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.15); z-index:999;">
+  <input type="text" placeholder="Tìm sản phẩm..." style="padding:8px; border:1px solid #ccc; border-radius:6px;">
+</div>
+
+<section class="banner">
+  <img src="../jpg/banner.jpg" alt="Banner">
+</section>
+
+<main>
+  <h2 class="title" style="margin-top: 60px;">Về chúng tôi</h2>
+
+  <section class="about-intro-section">
+    <div class="about-image-wrapper">
+      <img src="../jpg/ab02.jpg" alt="Set quà MOC">
+    </div>
+    <div class="about-content-wrapper">
+      <h3>Về HOMI và hành trình "Gửi trọn tiện ích, trao vạn yêu thương"</h3>
+      <p>HOMI ra đời từ khát vọng nâng tầm phong cách sống cho những gia đình hiện đại, nơi mỗi cá nhân đều trân trọng sự tiện nghi và ngăn nắp. Chúng mình thấu hiểu rằng, sau những giờ làm việc hối hả, một căn bếp ấm cúng với những dụng cụ thông minh hay một không gian sống sạch thoáng chính là chiếc chìa khóa mở ra sự thư thái trọn vẹn. Tại HOMI, mỗi thiết bị điện hay dụng cụ vệ sinh đều được tuyển chọn để thay bạn chăm sóc ngôi nhà từng chút một. Chúng mình hy vọng sẽ cùng bạn 'vun đắp sự tiện nghi, lan tỏa vạn yêu thương' ngay trong chính tổ ấm thân thuộc của mình.</p>
+    </div>
+  </section>
+
+  <section class="about-intro-section reverse">
+    <div class="about-image-wrapper">
+      <img src="../jpg/ab01.jpg" alt="Thắp nến MOC">
+    </div>
+    <div class="about-content-wrapper">
+      <h3>HOMI - Đồ gia dụng cho cuộc sống hiện đại</h3>
+      <p>Sản phẩm của HOMI không chỉ đơn thuần là những vật dụng phục vụ sinh hoạt hằng ngày, mà còn góp phần nâng tầm chất lượng cuộc sống trong từng không gian sống. Chúng mình mang đến đa dạng các mặt hàng từ thiết bị điện tử tiện ích, dụng cụ nhà bếp thông minh đến các sản phẩm vệ sinh và làm sạch hiện đại, giúp công việc nhà trở nên nhẹ nhàng và hiệu quả hơn. HOMI cam kết cung cấp sản phẩm chất lượng cao, nguồn gốc rõ ràng, được chọn lọc kỹ lưỡng để đảm bảo an toàn và độ bền. Mỗi sản phẩm là sự kết hợp giữa tính tiện nghi và sự tinh tế, hướng đến một cuộc sống gọn gàng, thoải mái và tiện lợi cho bạn và gia đình.</p>
+    </div>
+  </section>
+
+  <section class="scent-harmony">
+    <h3>Bộ sưu tập tiện nghi cho ngôi nhà</h3>
+    <p>Khám phá thế giới đồ gia dụng hiện đại tại HOMI qua 4 nhóm chính:</p>
+    <div class="scent-grid">
+      <div class="scent-box">
+        <strong>🍳 Thiết bị nhà bếp (Tiện lợi & Hiện đại)</strong>
+        <p>Nồi cơm điện, Bếp từ đôi, Nồi chiên không dầu.</p>
+      </div>
+      <div class="scent-box">
+        <strong>🥣 Dụng cụ chế biến thực phẩm (Gọn gàng & Đa năng)</strong>
+        <p>Máy xay sinh tố, Máy khuấy bột, Kệ đựng gia vị.</p>
+      </div>
+      <div class="scent-box">
+        <strong>🍋🧹 Thiết bị vệ sinh & làm sạch (Sạch sẽ & Nhanh chóng)</strong>
+        <p>Robot hút bụi, Máy hút bụi cầm tay, Bộ lau nhà thông minh.</p>
+      </div>
+      <div class="scent-box">
+        <strong>🔌 Điện gia dụng & tiện ích (Thoải mái & Tiết kiệm)</strong>
+        <p>Quạt điều hòa, Máy lọc không khí, Hộp đựng thực phẩm.</p>
+      </div>
+    </div>
+  </section>
+
+  <h3 class="member-title">Thành viên nhóm</h3>
+  <div class="member-list">
+    <div class="member-card" data-role="Trang đăng ký + Trang thành viên">
+      <h3>Nguyễn Võ Mai Trâm</h3>
+      <p><b>MSSV:</b> 24717901</p>
+      <p class="role">Trang đăng ký + Trang thành viên</p>
+    </div>
+    <div class="member-card" data-role="Trang sản phẩm + Footer">
+      <h3>Trương Thu Nga</h3>
+      <p><b>MSSV:</b> 24718201</p>
+      <p class="role">Trang sản phẩm + Footer</p>
+    </div>
+    <div class="member-card" data-role="Trang chủ + Trang giới thiệu">
+      <h3>Nguyễn Thị Trương Hoa</h3>
+      <p><b>MSSV:</b> 24723611</p>
+      <p class="role">Trang chủ + Trang giới thiệu</p>
+    </div>
+    <div class="member-card" data-role="Trang chi tiết + Khuyến mãi">
+      <h3>Lê Thị Kim Quyên</h3>
+      <p><b>MSSV:</b> 24713901</p>
+      <p class="role">Trang chi tiết + Khuyến mãi</p>
+    </div>
+    <div class="member-card" data-role="Trang liên hệ + yêu thích">
+      <h3>Nguyễn Hữu Huy</h3>
+      <p><b>MSSV:</b> 24725101</p>
+      <p class="role">Trang liên hệ + yêu thích</p>
+    </div>
+  </div>
+
+  <div id="memberModal" class="member-modal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeModal()">&times;</span>
+      <h2 id="modalName"></h2>
+      <p id="modalRole" class="modal-role-text"></p>
+      <hr>
+      <p id="modalDesc">Thành viên của HOMI với niềm đam mê mang lại sự tiện nghi và yêu thương.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-col brand">
+      <img src="../jpg/logo.jpg" class="footer-logo">
+      <p class="brand-desc">
+        HOMI mang đến giải pháp gia dụng thông minh, giúp nâng tầm không gian sống và mang lại sự tiện nghi tối đa cho gia đình bạn.
+      </p>
+
+      <div class="socials">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">🎵</a>
+      </div>
+
+      <div class="footer-map">
+        <h4>Bản đồ cửa hàng</h4>
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps?q=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM&output=embed"
+            loading="lazy">
+          </iframe>
+          <a href="https://www.google.com/maps?q=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM"
+             target="_blank"
+             class="map-overlay">
+            Xem trên Google Maps
+          </a>
+        </div>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM"
+           target="_blank"
+           class="btn-direction">
+          📍 Chỉ đường
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Hỗ trợ khách hàng</h4>
+      <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="shop.html">Sản phẩm</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+        <li><a href="#">Câu hỏi thường gặp</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Chính sách</h4>
+      <ul>
+        <li><a href="#">Đổi trả</a></li>
+        <li><a href="#">Bảo mật</a></li>
+        <li><a href="#">Vận chuyển</a></li>
+        <li><a href="#">Khuyến mãi</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact">
+      <h4>Liên hệ</h4>
+      <p>📍 Dương Quảng Hàm, TP.HCM</p>
+      <p>📞 0969.003.410</p>
+      <p>📧 HOMI@gmail.com</p>
+      <form id="subscribeForm" class="subscribe-box">
+        <input type="email" id="emailInput" placeholder="Nhập email..." required>
+        <button type="submit" class="btn-sub">Gửi</button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 HOMI | Mọi tiện ích, vạn yêu thương
+  </div>
+</footer>
+
+<script src="../js/about.js"></script>
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("subMenu");
+  menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+function toggleSearch() {
+  const box = document.getElementById("searchBox");
+  box.style.display = (box.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

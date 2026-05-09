@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký - HOMI</title>
+  <link rel="stylesheet" href="../css/register.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="../jpg/logo.jpg" alt="HOMI Logo">
+    <div class="brand-info">
+      <h1>HOMI</h1>
+      <p>Mọi tiện ích, vạn yêu thương</p>
+    </div>
+  </div>
+
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="shop.html">Sản phẩm</a>
+    <a href="about.html">Giới thiệu</a>
+    <a href="contact.html">Liên hệ</a>
+    <a href="login.html">Đăng nhập</a>
+  </nav>
+
+  <div class="header-icons">
+    <span onclick="toggleMenu()">☰</span>
+    <span onclick="toggleSearch()">🔍</span>
+  </div>
+</header>
+
+<div id="subMenu" style="display:none; position:absolute; top:70px; right:5%; background:white; padding:18px 22px; border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,0.12); z-index:999; min-width:160px; border:1px solid #e8dfd4;">
+  <a href="index.html">Trang chủ</a><br>
+  <a href="shop.html">Sản phẩm</a><br>
+  <a href="about.html">Giới thiệu</a><br>
+  <a href="login.html">Đăng nhập</a><br>
+  <a href="register.html">Đăng ký</a><br>
+  <a href="cart.html">Giỏ hàng</a>
+</div>
+
+<div id="searchBox" style="display:none; position:absolute; top:70px; right:5%; background:white; padding:12px; border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,0.12); z-index:999; border:1px solid #e8dfd4;">
+  <input type="text" placeholder="Tìm sản phẩm...">
+</div>
+
+<section class="banner">
+  <img src="../jpg/banner.jpg" alt="Banner HOMI">
+</section>
+
+<div class="login-container">
+  <div class="login-box">
+    <h2>Tạo tài khoản</h2>
+    <p class="subtitle">Tham gia HOMI để trải nghiệm mua sắm thông minh hơn</p>
+
+    <form id="registerForm" novalidate>
+
+      <div class="input-group">
+        <span class="icon">👤</span>
+        <input type="text" id="username" placeholder="Tên đăng nhập" required autocomplete="username">
+      </div>
+
+      <div class="input-group">
+        <span class="icon">📧</span>
+        <input type="email" id="email" placeholder="Email" required autocomplete="email">
+      </div>
+      <small id="emailError" class="error"></small>
+
+      <div class="input-group">
+        <span class="icon">📱</span>
+        <input type="text" id="phone" placeholder="Số điện thoại" required maxlength="10" inputmode="numeric">
+      </div>
+      <small id="phoneError" class="error"></small>
+
+      <div class="input-group">
+        <span class="icon">🔒</span>
+        <input type="password" id="password" placeholder="Mật khẩu" required autocomplete="new-password">
+        <span class="toggle" onclick="togglePass('password', this)" title="Hiện/ẩn mật khẩu"></span>
+      </div>
+
+      <div class="strength-bar-wrap">
+        <div class="strength-seg"></div>
+        <div class="strength-seg"></div>
+        <div class="strength-seg"></div>
+        <div class="strength-seg"></div>
+      </div>
+      <small id="passError" class="error"></small>
+
+      <div class="input-group">
+        <span class="icon">🔒</span>
+        <input type="password" id="confirmPassword" placeholder="Xác nhận mật khẩu" required autocomplete="new-password">
+        <span class="toggle" onclick="togglePass('confirmPassword', this)" title="Hiện/ẩn mật khẩu"></span>
+      </div>
+      <small id="confirmError" class="error"></small>
+
+      <button type="submit"><span>Đăng ký ngay</span></button>
+    </form>
+
+    <p class="footer-note">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-col brand">
+      <img src="../jpg/logo.jpg" class="footer-logo" alt="HOMI">
+      <p class="brand-desc">
+        HOMI mang đến giải pháp gia dụng thông minh, giúp nâng tầm không gian sống và mang lại sự tiện nghi tối đa cho gia đình bạn.
+      </p>
+
+      <div class="socials">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">🎵</a>
+      </div>
+
+      <div class="footer-map">
+        <h4>Bản đồ cửa hàng</h4>
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps?q=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM&output=embed"
+            loading="lazy">
+          </iframe>
+          <a href="https://www.google.com/maps?q=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM"
+             target="_blank" class="map-overlay">Xem trên Google Maps</a>
+        </div>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%20TPHCM"
+           target="_blank" class="btn-direction">📍 Chỉ đường</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Hỗ trợ khách hàng</h4>
+      <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="shop.html">Sản phẩm</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+        <li><a href="#">Câu hỏi thường gặp</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Chính sách</h4>
+      <ul>
+        <li><a href="#">Đổi trả</a></li>
+        <li><a href="#">Bảo mật</a></li>
+        <li><a href="#">Vận chuyển</a></li>
+        <li><a href="#">Khuyến mãi</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact">
+      <h4>Liên hệ</h4>
+      <p>📍 Dương Quảng Hàm, TP.HCM</p>
+      <p>📞 0969.003.410</p>
+      <p>📧 HOMI@gmail.com</p>
+
+      <form id="subscribeForm" class="subscribe-box">
+        <input type="email" id="emailInput" placeholder="Nhập email của bạn..." required>
+        <button type="submit" class="btn-sub">Gửi</button>
+      </form>
+
+      <div class="payment-methods">
+        <p>Phương thức thanh toán:</p>
+        <div class="payment-icons">
+          <img src="../jpg/Logo-MoMo-Square.webp" alt="Momo">
+          <img src="../jpg/vietcombank.jpg" alt="Vietcombank">
+          <img src="../jpg/debit card.jpg" alt="Debit Card">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 HOMI | Mọi tiện ích, vạn yêu thương
+  </div>
+</footer>
+
+<script src="../js/register.js"></script>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById('subMenu');
+  menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+  document.getElementById('searchBox').style.display = 'none';
+}
+
+function toggleSearch() {
+  const box = document.getElementById('searchBox');
+  box.style.display = box.style.display === 'block' ? 'none' : 'block';
+  document.getElementById('subMenu').style.display = 'none';
+}
+
+document.addEventListener('click', function(e) {
+  if (!e.target.closest('header')) {
+    document.getElementById('subMenu').style.display = 'none';
+    document.getElementById('searchBox').style.display = 'none';
+  }
+});
+
+document.getElementById('subscribeForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const emailInput = document.getElementById('emailInput');
+  const email = emailInput.value.trim();
+
+  if (!email.includes('@') || !email.includes('.')) {
+    alert('Email không hợp lệ!');
+    return;
+  }
+
+  let list = JSON.parse(localStorage.getItem('subscribers')) || [];
+  if (list.includes(email)) { alert('Email đã đăng ký rồi!'); return; }
+
+  list.push(email);
+  localStorage.setItem('subscribers', JSON.stringify(list));
+  alert('Đăng ký nhận tin thành công!');
+  emailInput.value = '';
+});
+</script>
+
+</body>
+</html>

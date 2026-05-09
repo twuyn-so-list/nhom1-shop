@@ -1,0 +1,85 @@
+.sitemap-container {
+  padding: 60px 5%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.tree {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.node {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  margin: 15px;
+  text-align: center;
+  min-width: 220px;
+  transition: 0.3s;
+}
+
+.node a {
+  text-decoration: none;
+  color: #2f4f3f;
+  font-weight: bold;
+}
+
+.node:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.root {
+  background: #2f4f3f;
+}
+
+.root a {
+  color: white;
+}
+
+.branch {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: relative;
+  margin-top: 40px;
+}
+
+.sub {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #555;
+}
+
+.sub a {
+  color: #c47a4a;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.sub a:hover {
+  text-decoration: underline;
+}
+
+.sub span {
+  font-style: italic;
+  color: #777;
+}
+
+@media (max-width: 768px) {
+  .branch {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .node {
+    width: 90%;
+  }
+}
